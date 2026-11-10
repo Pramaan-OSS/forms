@@ -504,7 +504,7 @@ const openFirstQuestionCard = async (page: Page, surveyUrl: string): Promise<str
 };
 
 /** Keep the operator's booking document local to this browser test. */
-const blockBookingPageEmbedRequests = (page: Page): Promise<void> =>
+const blockBookingPageEmbedRequests = (page: Page) =>
   page.route(
     (url) => url.hostname === BOOKING_PAGE_HOST,
     (route) =>

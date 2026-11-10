@@ -57,7 +57,7 @@ catalog:
   glob: 13.0.6
   # Read by scripts/check-catalog.mjs; also a packages/workflows dev dep.
   js-yaml: 4.3.2
-  "@playwright/test": 1.58.2
+  "@playwright/test": 1.65.0
   "@testing-library/react": 16.3.2
   # --- lint & format ---
   prettier: 3.8.3
